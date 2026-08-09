@@ -1,3 +1,6 @@
+# QiitaURL
+https://qiita.com/suneo46/items/952b00ea5978a54cd958
+
 # 家計簿（Kakeibo App）
 
 Vue.js 3 + Vite で作った、収支の記録・月間集計・カテゴリ別グラフ表示ができる家計簿アプリです。
