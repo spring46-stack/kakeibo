@@ -1,3 +1,6 @@
+# 画面画像
+<img width="1265" height="712" alt="家計簿" src="https://github.com/user-attachments/assets/a72faac3-484a-40b8-9472-55c27628370b" />
+
 # QiitaURL
 https://qiita.com/suneo46/items/952b00ea5978a54cd958
 
