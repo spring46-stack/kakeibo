@@ -1,9 +1,6 @@
 # 画面画像
 <img width="1265" height="712" alt="家計簿" src="https://github.com/user-attachments/assets/a72faac3-484a-40b8-9472-55c27628370b" />
 
-# QiitaURL
-https://qiita.com/suneo46/items/952b00ea5978a54cd958
-
 # 家計簿（Kakeibo App）
 
 Vue.js 3 + Vite で作った、収支の記録・月間集計・カテゴリ別グラフ表示ができる家計簿アプリです。
@@ -154,27 +151,27 @@ Vue.jsは、これまで作ったReactとよく似た「コンポーネントを
 
 ```
 kakeibo-app/
-├── README.md               … このファイル(手順+設計判断+React比較)
-├── SPEC.md                 … 仕様書
+├── README.md … このファイル(手順+設計判断+React比較)
+├── SPEC.md … 仕様書
 ├── package.json
 ├── vite.config.js
 ├── index.html
 └── src/
-    ├── main.js                     … アプリの起動地点
-    ├── App.vue                     … 状態管理の中心
-    ├── style.css
-    ├── utils/
-    │   ├── storage.js               … localStorageの読み書き
-    │   ├── categories.js            … カテゴリ一覧の定義
-    │   └── format.js                … 金額・日付のフォーマット関数
-    └── components/
-        ├── MonthSelector.vue         … 月の切り替え
-        ├── SummaryCards.vue          … 収入/支出/収支のカード
-        ├── TransactionForm.vue       … 記録の入力フォーム
-        ├── TransactionList.vue       … 記録の一覧
-        ├── TransactionItem.vue       … 記録1件分の表示
-        ├── CategoryChart.vue         … カテゴリ別内訳の棒グラフ
-        └── SpecModal.vue             … 仕様書のモーダル表示
+├── main.js … アプリの起動地点
+├── App.vue … 状態管理の中心
+├── style.css
+├── utils/
+│ ├── storage.js … localStorageの読み書き
+│ ├── categories.js … カテゴリ一覧の定義
+│ └── format.js … 金額・日付のフォーマット関数
+└── components/
+├── MonthSelector.vue … 月の切り替え
+├── SummaryCards.vue … 収入/支出/収支のカード
+├── TransactionForm.vue … 記録の入力フォーム
+├── TransactionList.vue … 記録の一覧
+├── TransactionItem.vue … 記録1件分の表示
+├── CategoryChart.vue … カテゴリ別内訳の棒グラフ
+└── SpecModal.vue … 仕様書のモーダル表示
 ```
 
 ## 5. うまくいかないときは
